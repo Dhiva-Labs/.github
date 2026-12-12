@@ -3,49 +3,49 @@
 <style>.h{font:600 18px 'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;fill:#70a5fd}.s{font:400 12px 'Segoe UI',Ubuntu,Sans-Serif;fill:#a9b1d6}.n{font:600 13px 'Segoe UI',Ubuntu,Sans-Serif;fill:#c0caf5}.p{font:400 12px 'Segoe UI',Ubuntu,Sans-Serif;fill:#7aa2f7}</style>
 <rect x="0.5" y="0.5" width="799" height="181" rx="6" fill="#1a1b27"/>
 <text x="25" y="38" class="h">Languages across Dhiva Labs</text>
-<text x="775" y="38" class="s" text-anchor="end">52 public repos · 44.3 MB of code</text>
+<text x="775" y="38" class="s" text-anchor="end">53 public repos · 47.7 MB of code</text>
 <clipPath id="bar"><rect x="25" y="56" width="750" height="12" rx="6"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="25.00" y="56" width="349.73" height="12" fill="#00B4AB"/>
-<rect x="374.73" y="56" width="196.50" height="12" fill="#dea584"/>
-<rect x="571.24" y="56" width="48.52" height="12" fill="#555555"/>
-<rect x="619.75" y="56" width="32.02" height="12" fill="#3178c6"/>
-<rect x="651.77" y="56" width="25.94" height="12" fill="#f1e05a"/>
-<rect x="677.71" y="56" width="20.15" height="12" fill="#3572A5"/>
-<rect x="697.85" y="56" width="19.30" height="12" fill="#89e051"/>
-<rect x="717.16" y="56" width="15.79" height="12" fill="#00ADD8"/>
-<rect x="732.95" y="56" width="13.93" height="12" fill="#f34b7d"/>
-<rect x="746.88" y="56" width="10.94" height="12" fill="#e34c26"/>
-<rect x="757.81" y="56" width="6.89" height="12" fill="#DA3434"/>
-<rect x="764.70" y="56" width="10.30" height="12" fill="#565f89"/>
+<rect x="25.00" y="56" width="327.53" height="12" fill="#00B4AB"/>
+<rect x="352.53" y="56" width="182.85" height="12" fill="#dea584"/>
+<rect x="535.38" y="56" width="72.67" height="12" fill="#f1e05a"/>
+<rect x="608.05" y="56" width="45.14" height="12" fill="#555555"/>
+<rect x="653.20" y="56" width="29.80" height="12" fill="#3178c6"/>
+<rect x="682.99" y="56" width="18.75" height="12" fill="#3572A5"/>
+<rect x="701.74" y="56" width="17.96" height="12" fill="#89e051"/>
+<rect x="719.70" y="56" width="14.69" height="12" fill="#00ADD8"/>
+<rect x="734.39" y="56" width="12.96" height="12" fill="#f34b7d"/>
+<rect x="747.36" y="56" width="10.90" height="12" fill="#e34c26"/>
+<rect x="758.26" y="56" width="6.41" height="12" fill="#DA3434"/>
+<rect x="764.67" y="56" width="10.33" height="12" fill="#565f89"/>
 </g>
 <circle cx="31.0" cy="94" r="5" fill="#00B4AB"/>
 <text x="43.0" y="98" class="n">Dart</text>
-<text x="198.5" y="98" class="p" text-anchor="end">46.6%</text>
+<text x="198.5" y="98" class="p" text-anchor="end">43.7%</text>
 <circle cx="218.5" cy="94" r="5" fill="#dea584"/>
 <text x="230.5" y="98" class="n">Rust</text>
-<text x="386.0" y="98" class="p" text-anchor="end">26.2%</text>
-<circle cx="406.0" cy="94" r="5" fill="#555555"/>
-<text x="418.0" y="98" class="n">C</text>
-<text x="573.5" y="98" class="p" text-anchor="end">6.5%</text>
-<circle cx="593.5" cy="94" r="5" fill="#3178c6"/>
-<text x="605.5" y="98" class="n">TypeScript</text>
-<text x="761.0" y="98" class="p" text-anchor="end">4.3%</text>
-<circle cx="31.0" cy="120" r="5" fill="#f1e05a"/>
-<text x="43.0" y="124" class="n">JavaScript</text>
-<text x="198.5" y="124" class="p" text-anchor="end">3.5%</text>
+<text x="386.0" y="98" class="p" text-anchor="end">24.4%</text>
+<circle cx="406.0" cy="94" r="5" fill="#f1e05a"/>
+<text x="418.0" y="98" class="n">JavaScript</text>
+<text x="573.5" y="98" class="p" text-anchor="end">9.7%</text>
+<circle cx="593.5" cy="94" r="5" fill="#555555"/>
+<text x="605.5" y="98" class="n">C</text>
+<text x="761.0" y="98" class="p" text-anchor="end">6.0%</text>
+<circle cx="31.0" cy="120" r="5" fill="#3178c6"/>
+<text x="43.0" y="124" class="n">TypeScript</text>
+<text x="198.5" y="124" class="p" text-anchor="end">4.0%</text>
 <circle cx="218.5" cy="120" r="5" fill="#3572A5"/>
 <text x="230.5" y="124" class="n">Python</text>
-<text x="386.0" y="124" class="p" text-anchor="end">2.7%</text>
+<text x="386.0" y="124" class="p" text-anchor="end">2.5%</text>
 <circle cx="406.0" cy="120" r="5" fill="#89e051"/>
 <text x="418.0" y="124" class="n">Shell</text>
-<text x="573.5" y="124" class="p" text-anchor="end">2.6%</text>
+<text x="573.5" y="124" class="p" text-anchor="end">2.4%</text>
 <circle cx="593.5" cy="120" r="5" fill="#00ADD8"/>
 <text x="605.5" y="124" class="n">Go</text>
-<text x="761.0" y="124" class="p" text-anchor="end">2.1%</text>
+<text x="761.0" y="124" class="p" text-anchor="end">2.0%</text>
 <circle cx="31.0" cy="146" r="5" fill="#f34b7d"/>
 <text x="43.0" y="150" class="n">C++</text>
-<text x="198.5" y="150" class="p" text-anchor="end">1.9%</text>
+<text x="198.5" y="150" class="p" text-anchor="end">1.7%</text>
 <circle cx="218.5" cy="146" r="5" fill="#e34c26"/>
 <text x="230.5" y="150" class="n">HTML</text>
 <text x="386.0" y="150" class="p" text-anchor="end">1.5%</text>
