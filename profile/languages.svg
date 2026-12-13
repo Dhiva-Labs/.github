@@ -6,15 +6,15 @@
 <text x="775" y="38" class="s" text-anchor="end">53 public repos · 47.7 MB of code</text>
 <clipPath id="bar"><rect x="25" y="56" width="750" height="12" rx="6"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="25.00" y="56" width="327.53" height="12" fill="#00B4AB"/>
-<rect x="352.53" y="56" width="182.85" height="12" fill="#dea584"/>
-<rect x="535.38" y="56" width="72.67" height="12" fill="#f1e05a"/>
-<rect x="608.05" y="56" width="45.14" height="12" fill="#555555"/>
-<rect x="653.20" y="56" width="29.80" height="12" fill="#3178c6"/>
-<rect x="682.99" y="56" width="18.75" height="12" fill="#3572A5"/>
-<rect x="701.74" y="56" width="17.96" height="12" fill="#89e051"/>
-<rect x="719.70" y="56" width="14.69" height="12" fill="#00ADD8"/>
-<rect x="734.39" y="56" width="12.96" height="12" fill="#f34b7d"/>
+<rect x="25.00" y="56" width="327.49" height="12" fill="#00B4AB"/>
+<rect x="352.49" y="56" width="182.82" height="12" fill="#dea584"/>
+<rect x="535.30" y="56" width="72.77" height="12" fill="#f1e05a"/>
+<rect x="608.08" y="56" width="45.14" height="12" fill="#555555"/>
+<rect x="653.22" y="56" width="29.79" height="12" fill="#3178c6"/>
+<rect x="683.01" y="56" width="18.74" height="12" fill="#3572A5"/>
+<rect x="701.75" y="56" width="17.96" height="12" fill="#89e051"/>
+<rect x="719.71" y="56" width="14.69" height="12" fill="#00ADD8"/>
+<rect x="734.40" y="56" width="12.96" height="12" fill="#f34b7d"/>
 <rect x="747.36" y="56" width="10.90" height="12" fill="#e34c26"/>
 <rect x="758.26" y="56" width="6.41" height="12" fill="#DA3434"/>
 <rect x="764.67" y="56" width="10.33" height="12" fill="#565f89"/>

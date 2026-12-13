@@ -122,7 +122,7 @@
     
 
     <text class="description" x="25" y="-5"> 
-      <tspan dy="1.2em" x="25">SSH terminal and SFTP client for Android with strict host-key</tspan><tspan dy="1.2em" x="25">verification</tspan>
+      <tspan dy="1.2em" x="25">Free, open-source SSH &#38; SFTP client for Android, Windows,</tspan><tspan dy="1.2em" x="25">Linux and macOS. Strict host keys, Mosh, remote desktop...</tspan>
     </text>
 
     <g transform="translate(30, 65)">
