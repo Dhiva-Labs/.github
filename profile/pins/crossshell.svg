@@ -122,7 +122,7 @@
     
 
     <text class="description" x="25" y="-5"> 
-      <tspan dy="1.2em" x="25">Two machines, one desk: SSH both ways, files, port forwards</tspan><tspan dy="1.2em" x="25">and remote desktop between Linux and Windows on your...</tspan>
+      <tspan dy="1.2em" x="25">CrossShell: free, open-source app for Linux and Windows</tspan><tspan dy="1.2em" x="25">that links two computers on your local network. SSH both...</tspan>
     </text>
 
     <g transform="translate(30, 65)">
