@@ -1,12 +1,12 @@
 {
-  "repos": "58",
-  "commits": "2,605",
+  "repos": "60",
+  "commits": "2,609",
   "prs_merged": "317",
   "issues_closed": "78",
-  "releases": "106",
-  "downloads": "1,479",
+  "releases": "107",
+  "downloads": "1,508",
   "stars": "23",
   "languages": "22",
   "upstream": "15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }
