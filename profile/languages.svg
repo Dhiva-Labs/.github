@@ -3,46 +3,46 @@
 <style>.h{font:600 18px 'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;fill:#70a5fd}.s{font:400 12px 'Segoe UI',Ubuntu,Sans-Serif;fill:#a9b1d6}.n{font:600 13px 'Segoe UI',Ubuntu,Sans-Serif;fill:#c0caf5}.p{font:400 12px 'Segoe UI',Ubuntu,Sans-Serif;fill:#7aa2f7}</style>
 <rect x="0.5" y="0.5" width="799" height="181" rx="6" fill="#1a1b27"/>
 <text x="25" y="38" class="h">Languages across Dhiva Labs</text>
-<text x="775" y="38" class="s" text-anchor="end">59 public repos · 58.4 MB of code</text>
+<text x="775" y="38" class="s" text-anchor="end">59 public repos · 59.4 MB of code</text>
 <clipPath id="bar"><rect x="25" y="56" width="750" height="12" rx="6"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="25.00" y="56" width="279.78" height="12" fill="#00B4AB"/>
-<rect x="304.78" y="56" width="234.36" height="12" fill="#dea584"/>
-<rect x="539.14" y="56" width="60.50" height="12" fill="#f1e05a"/>
-<rect x="599.64" y="56" width="45.29" height="12" fill="#3178c6"/>
-<rect x="644.93" y="56" width="36.91" height="12" fill="#555555"/>
-<rect x="681.84" y="56" width="17.58" height="12" fill="#3572A5"/>
-<rect x="699.41" y="56" width="14.92" height="12" fill="#89e051"/>
-<rect x="714.34" y="56" width="14.69" height="12" fill="#f34b7d"/>
-<rect x="729.02" y="56" width="13.45" height="12" fill="#A97BFF"/>
-<rect x="742.47" y="56" width="11.98" height="12" fill="#00ADD8"/>
-<rect x="754.46" y="56" width="9.18" height="12" fill="#e34c26"/>
-<rect x="763.63" y="56" width="11.37" height="12" fill="#565f89"/>
+<rect x="25.00" y="56" width="280.94" height="12" fill="#00B4AB"/>
+<rect x="305.94" y="56" width="231.97" height="12" fill="#dea584"/>
+<rect x="537.91" y="56" width="59.57" height="12" fill="#f1e05a"/>
+<rect x="597.48" y="56" width="44.60" height="12" fill="#3178c6"/>
+<rect x="642.08" y="56" width="36.34" height="12" fill="#555555"/>
+<rect x="678.42" y="56" width="22.05" height="12" fill="#3572A5"/>
+<rect x="700.47" y="56" width="14.77" height="12" fill="#89e051"/>
+<rect x="715.24" y="56" width="14.46" height="12" fill="#f34b7d"/>
+<rect x="729.70" y="56" width="13.26" height="12" fill="#A97BFF"/>
+<rect x="742.96" y="56" width="11.80" height="12" fill="#00ADD8"/>
+<rect x="754.76" y="56" width="9.04" height="12" fill="#e34c26"/>
+<rect x="763.80" y="56" width="11.20" height="12" fill="#565f89"/>
 </g>
 <circle cx="31.0" cy="94" r="5" fill="#00B4AB"/>
 <text x="43.0" y="98" class="n">Dart</text>
-<text x="198.5" y="98" class="p" text-anchor="end">37.3%</text>
+<text x="198.5" y="98" class="p" text-anchor="end">37.5%</text>
 <circle cx="218.5" cy="94" r="5" fill="#dea584"/>
 <text x="230.5" y="98" class="n">Rust</text>
-<text x="386.0" y="98" class="p" text-anchor="end">31.2%</text>
+<text x="386.0" y="98" class="p" text-anchor="end">30.9%</text>
 <circle cx="406.0" cy="94" r="5" fill="#f1e05a"/>
 <text x="418.0" y="98" class="n">JavaScript</text>
-<text x="573.5" y="98" class="p" text-anchor="end">8.1%</text>
+<text x="573.5" y="98" class="p" text-anchor="end">7.9%</text>
 <circle cx="593.5" cy="94" r="5" fill="#3178c6"/>
 <text x="605.5" y="98" class="n">TypeScript</text>
-<text x="761.0" y="98" class="p" text-anchor="end">6.0%</text>
+<text x="761.0" y="98" class="p" text-anchor="end">5.9%</text>
 <circle cx="31.0" cy="120" r="5" fill="#555555"/>
 <text x="43.0" y="124" class="n">C</text>
-<text x="198.5" y="124" class="p" text-anchor="end">4.9%</text>
+<text x="198.5" y="124" class="p" text-anchor="end">4.8%</text>
 <circle cx="218.5" cy="120" r="5" fill="#3572A5"/>
 <text x="230.5" y="124" class="n">Python</text>
-<text x="386.0" y="124" class="p" text-anchor="end">2.3%</text>
+<text x="386.0" y="124" class="p" text-anchor="end">2.9%</text>
 <circle cx="406.0" cy="120" r="5" fill="#89e051"/>
 <text x="418.0" y="124" class="n">Shell</text>
 <text x="573.5" y="124" class="p" text-anchor="end">2.0%</text>
 <circle cx="593.5" cy="120" r="5" fill="#f34b7d"/>
 <text x="605.5" y="124" class="n">C++</text>
-<text x="761.0" y="124" class="p" text-anchor="end">2.0%</text>
+<text x="761.0" y="124" class="p" text-anchor="end">1.9%</text>
 <circle cx="31.0" cy="146" r="5" fill="#A97BFF"/>
 <text x="43.0" y="150" class="n">Kotlin</text>
 <text x="198.5" y="150" class="p" text-anchor="end">1.8%</text>
